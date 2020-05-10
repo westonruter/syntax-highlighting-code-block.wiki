@@ -22,9 +22,12 @@ When a filter is provided, the theme selector in Customizer is automatically dis
 You can now restrict which languages are used for auto-detection using the following filter:
 
 ```php
-add_filter( 'syntax_highlighting_code_block_auto_detect_languages', function() {
-    return [ 'ruby', 'python', 'perl' ];
-} );
+add_filter(
+	'syntax_highlighting_code_block_auto_detect_languages',
+	function() {
+		return [ 'ruby', 'python', 'perl' ];
+	}
+);
 ```
 
 This can ensure the right language is used when the source is ambiguous. 
@@ -34,11 +37,14 @@ This can ensure the right language is used when the source is ambiguous.
 The default block attributes are defined in PHP and can be manipulated with a normal WordPress plugin. For example, if you want all blocks to have wrapped lines and have PHP selected by default, you can do so with this PHP plugin code:
 
 ```php
-add_action( 'init', function() {
-	$block_type = WP_Block_Type_Registry::get_instance()->get_registered( 'core/code' );
-	$block_type->attributes['language']['default'] = 'php';
-	$block_type->attributes['wrapLines']['default'] = true;
-} );
+add_action(
+	'init',
+	function() {
+		$block_type = WP_Block_Type_Registry::get_instance()->get_registered( 'core/code' );
+		$block_type->attributes['language']['default'] = 'php';
+		$block_type->attributes['wrapLines']['default'] = true;
+	}
+);
 ```
 
 This will affect not only new Code blocks you create but also previous Code blocks which may have been added before activating the Syntax-Highlighting Code Block.
