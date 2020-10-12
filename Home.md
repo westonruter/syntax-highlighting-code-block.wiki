@@ -43,7 +43,8 @@ add_action(
 		$block_type = WP_Block_Type_Registry::get_instance()->get_registered( 'core/code' );
 		$block_type->attributes['language']['default'] = 'php';
 		$block_type->attributes['wrapLines']['default'] = true;
-	}
+	},
+	101 // After \Syntax_Highlighting_Code_Block\init() runs.
 );
 ```
 
