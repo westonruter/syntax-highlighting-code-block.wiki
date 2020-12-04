@@ -120,7 +120,6 @@ pre.wp-block-code {
 pre.wp-block-code::after {
     content: attr(data-shcb-language-slug);
     font-weight: bold;
-    position: absolute;
     top: 0px;
     right: 5px;
 }
