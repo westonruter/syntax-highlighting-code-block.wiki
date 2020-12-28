@@ -50,6 +50,13 @@ add_action(
 
 This will affect not only new Code blocks you create but also previous Code blocks which may have been added before activating the Syntax-Highlighting Code Block.
 
+Supported attributes:
+
+- `language`
+- `highlightedLines`
+- `showLineNumbers`
+- `wrapLines`
+
 ### Suppress all plugin styles
 
 If you don't want any of the plugin's styles to be added to the frontend, since perhaps you want to use your own instead, you can do so with the `syntax_highlighting_code_block_styling` filter. For example, this PHP plugin code:
