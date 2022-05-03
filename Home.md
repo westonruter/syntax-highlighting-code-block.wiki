@@ -131,3 +131,7 @@ pre.wp-block-code::after {
     right: 5px;
 }
 ```
+
+## Syntax Highlighting in Comments
+
+By default the plugin does not add syntax highlighting to code in comments (i.e. replies to a post/page). If you'd like to make that possible, you can activate the [Syntax-highlighting Code Comments](https://gist.github.com/westonruter/d35a909df087d90e0100d111eed77faa) extension plugin. This plugin automatically wraps `<code>...</code>` inside of `<pre>` when it appears on a separate line, and then it adds the markup for syntax highlighting. For more, see [syntax-highlighting-code-block#24](https://github.com/westonruter/syntax-highlighting-code-block/issues/24).
