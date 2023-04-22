@@ -1,7 +1,7 @@
 ## Getting Started
 
 1. Install [`composer`](https://getcomposer.org/doc/00-intro.md).
-2. Install [`node`](https://nodejs.org/). If you do so via [`nvm`](https://github.com/nvm-sh/nvm), you'll get the [expected version](.nvmrc) installed when you do `nvm install`.
+2. Install [`node`](https://nodejs.org/). If you do so via [`nvm`](https://github.com/nvm-sh/nvm), you'll get the [expected version](../blob/develop/.nvmrc) installed when you do `nvm install`.
 3. Install the dependencies: `npm install && composer install`
 4. Build the plugin: `npm run build`
 
