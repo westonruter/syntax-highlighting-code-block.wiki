@@ -7,7 +7,7 @@
 
 ## Development Environment
 
-If you aren't using your own development environment, you can use the built-in [wp-env](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-env/) development environment: 
+If you aren't using your own, you can use the built-in [wp-env](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-env/) development environment: 
 
 ```bash
 npm run wp-env start
